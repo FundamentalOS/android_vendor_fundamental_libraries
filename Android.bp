@@ -936,26 +936,3 @@ java_import {
         "org.slf4j_slf4j-api",
     ],
 }
-
-// ---------------------------------------------------------------------------
-// androidx.compose.material3 ripple, split out from material3 at 1.5.0-alpha20+.
-// The app pins material3 1.5.0-alpha27; the tree ships material3 1.5.0-alpha16,
-// which has no ripple package (verified), so there is no duplicate class. Only
-// the ripple split is provided here; material3 itself stays the in-tree module.
-// ---------------------------------------------------------------------------
-
-android_library_import {
-    name: "androidx.compose.material3_material3-ripple",
-    aars: ["androidx/compose/material3/material3-ripple-android/1.5.0-alpha27/material3-ripple.aar"],
-    sdk_version: "35",
-    min_sdk_version: "24",
-    static_libs: [
-        "androidx.collection_collection",
-        "androidx.compose.animation_animation",
-        "androidx.compose.foundation_foundation",
-        "androidx.compose.runtime_runtime",
-        "androidx.compose.ui_ui-util",
-        "kotlin-stdlib",
-    ],
-}
-
