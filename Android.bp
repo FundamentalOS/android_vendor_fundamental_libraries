@@ -936,3 +936,15 @@ java_import {
         "org.slf4j_slf4j-api",
     ],
 }
+
+// ---------------------------------------------------------------------------
+// The Compose BOM only pins versions and has no code. QPR2 dropped its module,
+// but generateBp still lists it for the Weather app.
+// ---------------------------------------------------------------------------
+
+java_library {
+    name: "androidx.compose_compose-bom",
+    installable: false,
+    sdk_version: "35",
+    min_sdk_version: "24",
+}
