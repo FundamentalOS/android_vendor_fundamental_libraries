@@ -14,6 +14,7 @@ package {
     default_applicable_licenses: ["vendor_fundamental_libraries_license"],
     default_visibility: [
         "//packages/apps/Weather/app",
+        "//vendor/fundamental/ui",
         "//vendor/fundamental/libraries:__subpackages__",
     ],
 }
